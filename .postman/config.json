@@ -1,0 +1,16 @@
+{
+  "workspace": {
+    "id": "1731c071-6680-402d-9f8e-280b5b566778"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/accounts-accounts-api_52710987-cfd16dae-11a4-47fa-8e23-533b32e00325.postman_collection.json"
+    ],
+    "environments": [
+      "../postman/environments/Dev_52710987-0e13600e-b27b-4793-adc0-0e6b58a6993e.postman_environment.json"
+    ],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
